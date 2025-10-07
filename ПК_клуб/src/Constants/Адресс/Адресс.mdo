@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d137ce7-56f0-4589-bdc9-82d499c8757a">
+  <producedTypes>
+    <managerType typeId="3b4441eb-eb3c-40d1-8d68-e5cf7ab828fa" valueTypeId="32d5fab1-44ea-4942-b44d-a9887c2eec3f"/>
+    <valueManagerType typeId="8ad385c8-8bfb-4175-8a25-695d33492ca0" valueTypeId="b037ef08-5ddf-4533-bbf5-e6a47ebe095b"/>
+    <valueKeyType typeId="4d9b6d89-e117-4b32-9da8-b9c71a3331e7" valueTypeId="eead8810-0904-47b1-b044-bdf37747f62b"/>
+  </producedTypes>
+  <name>Адресс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Адресс</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>200</length>
+    </stringQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

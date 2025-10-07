@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3bacb8d1-7c82-489f-b81e-94c44adcf0f3">
+  <producedTypes>
+    <objectType typeId="c8de4e96-12fa-4860-8d1a-a1c2d0ffef6e" valueTypeId="e623886b-f571-41af-87e1-509e86180cab"/>
+    <refType typeId="47088473-2527-4bd3-bae3-4e6d3e8b693a" valueTypeId="0271e773-65e4-45af-8504-2ba357a1a8b2"/>
+    <selectionType typeId="2e59da48-6ab5-4e5f-a16d-a56a8aea8b16" valueTypeId="1632076f-197f-4f58-a9e0-7f3b2f2a07d8"/>
+    <listType typeId="299065a6-9fc1-4ad8-99ad-a4bca359fd43" valueTypeId="aa7656aa-0e42-43a7-82d5-40669ef7e707"/>
+    <managerType typeId="51c99737-4d9e-4b2c-af7d-ee8a5724c4c2" valueTypeId="da2980a3-8d45-41e0-8b38-a86130dd3f47"/>
+  </producedTypes>
+  <name>ТоварыИУслуги</name>
+  <synonym>
+    <key>ru</key>
+    <value>Товары и услуги</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ТоварыИУслуги.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ТоварыИУслуги.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Товар/Услуга</value>
+  </objectPresentation>
+  <hierarchical>true</hierarchical>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>120</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="3b718c63-5d53-4b01-9b07-9e06cb665cf0">
+    <name>Вид</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидТоваровИУслуг</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

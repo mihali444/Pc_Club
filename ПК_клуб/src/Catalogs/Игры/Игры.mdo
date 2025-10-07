@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a6f1bb39-775f-41e6-aadf-6dd1e04e2a70">
+  <producedTypes>
+    <objectType typeId="648915e6-085c-48d2-a378-0cd09d31836a" valueTypeId="04edc539-8c55-4539-b34a-fea957744dc7"/>
+    <refType typeId="b97f06ee-966c-403b-940d-ea050c79c3d8" valueTypeId="55f47b4c-02a7-4412-a540-aaea9c26fc4f"/>
+    <selectionType typeId="943e9106-5105-46b7-9203-1428f2d1bf4d" valueTypeId="21dbdc3b-4b77-43b1-a2f3-7884eb09a5f2"/>
+    <listType typeId="3fab965f-2f04-4cc1-befe-e03be140c18e" valueTypeId="c62d0d5b-94db-4bc2-8453-ccf489c8cdd2"/>
+    <managerType typeId="e933380a-2734-46d4-970c-b10474f0b9a5" valueTypeId="33104072-3777-496e-a15b-eb4b1927a7c7"/>
+  </producedTypes>
+  <name>Игры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Игры</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Игры.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Игры.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Игра</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

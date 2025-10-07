@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="20feb0d4-e752-48eb-90e5-8417b9437897">
+  <producedTypes>
+    <objectType typeId="66ae99f6-428e-4016-942d-b8ac9b656ce4" valueTypeId="8a355e5a-f39a-495e-9d3e-e9db0a9f25f7"/>
+    <refType typeId="083348cf-89e5-42bd-bf30-5c6c081467a3" valueTypeId="3a93a5b8-680e-4600-8c7f-5f89eb962909"/>
+    <selectionType typeId="718e3000-4e2e-4882-870f-c84b686db995" valueTypeId="c4fca4c4-248f-4c68-8ed3-5990fffbd6c6"/>
+    <listType typeId="ce814878-81dc-4f46-844b-c6d7e44a6ba1" valueTypeId="f8874942-9792-4b1a-a10d-e4ec57db28e8"/>
+    <managerType typeId="f43816dc-62b0-40f0-a924-87cc6cd2b1e8" valueTypeId="b3e88141-56bd-4a1b-ad50-5265ac5e8e11"/>
+  </producedTypes>
+  <name>Залы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Залы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Залы.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Залы.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Зал</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <predefined>
+    <items id="4e3f224e-8115-4441-b937-40d8a9f46378">
+      <name>VIPЗал</name>
+      <description>VIP зал</description>
+      <code xsi:type="core:StringValue">
+        <value>000000001</value>
+      </code>
+    </items>
+    <items id="a7439b58-70cc-4ccc-aef6-6576b124136e">
+      <name>ОбщийЗал</name>
+      <description>Общий зал</description>
+      <code xsi:type="core:StringValue">
+        <value>000000002</value>
+      </code>
+    </items>
+  </predefined>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

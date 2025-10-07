@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c4c39d5f-2b6e-484f-b5be-50ff48662c1f">
+  <producedTypes>
+    <selectionType typeId="b96d9ea9-79c0-4e4e-b414-b09ef7539904" valueTypeId="ccd7e37f-9490-458a-a9c3-7e8434b83373"/>
+    <listType typeId="93502e25-11ca-42aa-8e8a-5623278e8561" valueTypeId="6369ee98-71a9-433d-9d83-383c0a191ac3"/>
+    <managerType typeId="37750e1f-2cc8-47e8-9cdd-4c0c33ebdb88" valueTypeId="5f261878-7119-466b-9605-400db1e16267"/>
+    <recordSetType typeId="5ee3e75e-ae94-4fc5-89be-50f446fb479b" valueTypeId="65df7667-97a5-4719-bd87-db0f6fb19de1"/>
+    <recordKeyType typeId="3dcdbd18-f0d9-45c4-9321-509817cb8064" valueTypeId="3c72a557-2056-4592-a6e9-efcab9b3c5d9"/>
+    <recordType typeId="b963f380-4e66-4b61-a82a-78bc31b93896" valueTypeId="4334ff8b-a6f5-41fd-89a1-69f35c0af948"/>
+    <recordManagerType typeId="fb63db69-e243-422e-ac9d-6173cdfbc0cc" valueTypeId="8d16783f-19fd-44af-8443-03dc820f16cb"/>
+  </producedTypes>
+  <name>Бронирование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бронирование</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="c5482e35-45c2-4510-893f-89e28e95b9af">
+    <name>НачалоБрони</name>
+    <synonym>
+      <key>ru</key>
+      <value>Начало брони</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="cbf12e8e-8958-4a29-8615-ef3e51d8deaf">
+    <name>КонецБрони</name>
+    <synonym>
+      <key>ru</key>
+      <value>Конец брони</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="708b5e40-3816-4627-a61b-ce0ace594b34">
+    <name>Компьютеры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Компьютеры</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Компьютеры</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a8c2b18a-b03c-4aa7-84f1-41d427e5f3f7">
+  <producedTypes>
+    <selectionType typeId="4ac5d114-07b0-43c9-aa78-31ec33aadd46" valueTypeId="64def252-7fba-46a7-8381-4e59d99583f5"/>
+    <listType typeId="46b4deac-2298-4d05-bfdf-082324f222f2" valueTypeId="40217d5a-edc0-4229-b93e-00caafd46434"/>
+    <managerType typeId="07a2942e-08cf-473e-9dd6-344e7b3479d6" valueTypeId="cfbf66dd-0242-46ce-ada8-b2e82ed207f4"/>
+    <recordSetType typeId="95ca7a1b-3cdd-41f1-b656-d2f68aeea1fb" valueTypeId="ea8f33b2-ffeb-46b6-a29b-0321ae24f302"/>
+    <recordKeyType typeId="162eadc9-c3b4-40d2-ba9f-676a7d8e03fd" valueTypeId="d2794401-14a0-432d-a94f-b4885a86705b"/>
+    <recordType typeId="a22b0227-8cd7-431d-990c-3059704f961d" valueTypeId="59c4aba7-ebca-4e0a-8e21-b41729d1e1c3"/>
+  </producedTypes>
+  <name>Выручка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выручка</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="b18793bf-f3b0-41d0-ab39-9639ca278f0e">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="2330037b-b26f-4d9f-9318-517301492694">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Клиенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

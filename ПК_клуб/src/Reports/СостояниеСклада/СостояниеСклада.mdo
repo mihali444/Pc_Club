@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2e1732fe-65c9-4d50-be55-9fe024c40943">
+  <producedTypes>
+    <objectType typeId="04838da1-60dc-45c1-9101-48e19012e4aa" valueTypeId="f62b63d1-f72f-4770-963d-bd0d951ed5e6"/>
+    <managerType typeId="b7be8a99-d9bf-4b79-8566-e83a72b0abde" valueTypeId="d893cc7e-6684-4b11-9bda-93463635dc29"/>
+  </producedTypes>
+  <name>СостояниеСклада</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояние склада</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.СостояниеСклада.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="58ebabbd-aa36-46b7-90d1-5ea521bce155">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

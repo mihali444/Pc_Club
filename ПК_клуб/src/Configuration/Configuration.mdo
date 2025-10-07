@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="18a65516-cd3b-4ce7-87a1-c852b7176569">
+  <name>КомпьютерныйКлуб</name>
+  <synonym>
+    <key>ru</key>
+    <value>Компьютерный клуб</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="58c35771-cb32-497d-b379-86e3ba1c0363"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="879f7f33-6aac-4f1a-b847-3d11a0199b6b"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="aa37467d-a8d9-4d47-b31b-b137ab6d0e04"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="a11b5e67-a447-4169-9bde-6982cac1917a"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="a9708bf7-2271-46ef-a013-74be93523960"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="18bd4590-3377-44ea-89a9-e7a2e1913328"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="a99dbd63-53ef-4ad3-a5b4-5ee682207035"/>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <mainSectionPicture/>
+  <defaultStyle>Style.основной</defaultStyle>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="b117a5d3-5d64-4431-acc0-217f4d6ab885">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.Клуб</subsystems>
+  <subsystems>Subsystem.Бар</subsystems>
+  <styles>Style.основной</styles>
+  <commonPictures>CommonPicture.ОбщаяКартинка1</commonPictures>
+  <commonPictures>CommonPicture.ОбщаяКартинка2</commonPictures>
+  <commonModules>CommonModule.Служебный</commonModules>
+  <constants>Constant.НаименованиеОрганизации</constants>
+  <constants>Constant.Адресс</constants>
+  <constants>Constant.СкидкаВИПКлиентам</constants>
+  <constants>Constant.НомерТелефона</constants>
+  <commonForms>CommonForm.Настройки</commonForms>
+  <commonForms>CommonForm.РабочийСтол</commonForms>
+  <catalogs>Catalog.Клиенты</catalogs>
+  <catalogs>Catalog.ТоварыИУслуги</catalogs>
+  <catalogs>Catalog.Залы</catalogs>
+  <catalogs>Catalog.Компьютеры</catalogs>
+  <catalogs>Catalog.Игры</catalogs>
+  <documents>Document.ПокупкаТовара</documents>
+  <documents>Document.ПродажаТовара</documents>
+  <documents>Document.Бронь</documents>
+  <enums>Enum.ВидТоваровИУслуг</enums>
+  <reports>Report.СостояниеСклада</reports>
+  <reports>Report.Выручка</reports>
+  <informationRegisters>InformationRegister.Цены</informationRegisters>
+  <informationRegisters>InformationRegister.Бронирование</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ОстаткиТовара</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.Выручка</accumulationRegisters>
+</mdclass:Configuration>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="76d35118-5280-4de5-bbc2-1d646edcbc05">
+  <name>Бар</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бар</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>StdPicture.GroupConversation</picture>
+  </picture>
+  <content>Catalog.ТоварыИУслуги</content>
+  <content>Document.ПокупкаТовара</content>
+  <content>Document.ПродажаТовара</content>
+  <content>AccumulationRegister.ОстаткиТовара</content>
+  <content>InformationRegister.Цены</content>
+  <content>Report.СостояниеСклада</content>
+</mdclass:Subsystem>

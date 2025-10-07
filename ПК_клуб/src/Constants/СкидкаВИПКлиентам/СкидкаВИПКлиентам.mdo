@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c14ede79-a66f-49b2-b1fb-60adac25a870">
+  <producedTypes>
+    <managerType typeId="2da79357-c572-4855-91fd-e66cb549a9eb" valueTypeId="bf94fd5e-e82a-4a4a-8656-925bd3bcf2a5"/>
+    <valueManagerType typeId="2f73d9da-0e77-4ea6-9d27-c156ad89cea6" valueTypeId="c04081c8-80bf-45d4-9574-edbff2246d89"/>
+    <valueKeyType typeId="544c1ba1-971a-4446-8ce1-f28bd3a4d942" valueTypeId="4dc8adf7-2cfa-4849-aedc-f6adf58a8618"/>
+  </producedTypes>
+  <name>СкидкаВИПКлиентам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Скидка ВИП Клиентам</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>2</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c8810e7-f5e3-4da5-9a96-ec8424a75f9c">
+  <name>Клуб</name>
+  <synonym>
+    <key>ru</key>
+    <value>Клуб</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>StdPicture.ActiveUsers</picture>
+  </picture>
+  <content>Constant.НаименованиеОрганизации</content>
+  <content>Constant.Адресс</content>
+  <content>Constant.СкидкаВИПКлиентам</content>
+  <content>Constant.НомерТелефона</content>
+  <content>Catalog.Клиенты</content>
+  <content>Catalog.Залы</content>
+  <content>Catalog.Компьютеры</content>
+  <content>Catalog.Игры</content>
+  <content>CommonModule.Служебный</content>
+  <content>CommonForm.Настройки</content>
+  <content>CommonPicture.ОбщаяКартинка2</content>
+  <content>Document.Бронь</content>
+  <content>AccumulationRegister.Выручка</content>
+  <content>InformationRegister.Цены</content>
+  <content>InformationRegister.Бронирование</content>
+  <content>Report.Выручка</content>
+</mdclass:Subsystem>
